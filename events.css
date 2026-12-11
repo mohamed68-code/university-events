@@ -413,9 +413,9 @@ button:focus-visible {
 /* header logo (real SU mark) */
 .brand-logo {
   display: block;
-  height: 34px;
+  height: 42px;
   width: auto;
 }
 @media (max-width: 700px) {
-  .brand-logo { height: 28px; }
+  .brand-logo { height: 32px; }
 }
