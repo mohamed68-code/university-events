@@ -410,3 +410,12 @@ button:focus-visible {
   }
   .card:hover { transform: none; }
 }
+/* header logo (real SU mark) */
+.brand-logo {
+  display: block;
+  height: 34px;
+  width: auto;
+}
+@media (max-width: 700px) {
+  .brand-logo { height: 28px; }
+}
