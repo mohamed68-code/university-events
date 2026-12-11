@@ -419,3 +419,5 @@ button:focus-visible {
 @media (max-width: 700px) {
   .brand-logo { height: 32px; }
 }
+/* a card whose photo is still missing: hide the broken image, keep the note */
+.card-media.is-missing img { display: none; }
