@@ -421,3 +421,9 @@ button:focus-visible {
 }
 /* a card whose photo is still missing: hide the broken image, keep the note */
 .card-media.is-missing img { display: none; }
+
+/* two-photo gallery */
+.gallery-2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) {
+  .gallery-2 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+}
