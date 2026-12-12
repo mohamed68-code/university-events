@@ -423,7 +423,12 @@ button:focus-visible {
 .card-media.is-missing img { display: none; }
 
 /* two-photo gallery */
-.gallery-2 { grid-template-columns: repeat(2, 1fr); }
+.gallery-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
 @media (max-width: 860px) {
   .gallery-2 { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 }
